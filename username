@@ -1,0 +1,12 @@
+import java.until.Scaner;
+public class StudentDetails(
+    public static void main(String[]args){
+        Scaner sc " new Scaner(System.in);
+        System.out.print("Enter your name ");
+        String name " sc.nextLine();
+
+
+
+
+    }
+) 
